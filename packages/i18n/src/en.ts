@@ -1,0 +1,97 @@
+export const en = {
+  common: {
+    appName: 'Mom & Baby Health',
+    loading: 'Loading...',
+    error: 'Something went wrong',
+    retry: 'Try again',
+    back: 'Back',
+    search: 'Search...',
+    readMore: 'Read more',
+    minutes: 'min read',
+    week: 'Week',
+    month: 'Month',
+    noResults: 'No results found',
+  },
+  tabs: {
+    home: 'Home',
+    modules: 'Modules',
+    search: 'Search',
+    favorites: 'Favorites',
+  },
+  home: {
+    greeting: 'Welcome',
+    subtitle: 'Your complete maternal and child health guide',
+    featured: 'Featured',
+    modules: 'Modules',
+    quickAccess: 'Quick access',
+  },
+  modules: {
+    fertilite: {
+      title: 'Fertility',
+      description: 'Understand your cycle and optimize your chances of pregnancy',
+    },
+    grossesse: {
+      title: 'Pregnancy',
+      description: 'Follow your pregnancy week by week',
+    },
+    naissance: {
+      title: 'Birth',
+      description: 'Prepare for childbirth and the postpartum period',
+    },
+    nourrisson: {
+      title: 'Newborn',
+      description: 'Your baby\'s first months of life (0–6 months)',
+    },
+    nutrition: {
+      title: 'Baby Nutrition',
+      description: 'Food diversification and recipes (6–24 months)',
+    },
+    sante: {
+      title: 'Health & Vaccines',
+      description: 'Vaccine schedule and common illnesses',
+    },
+  },
+  article: {
+    summary: 'Summary',
+    readingTime: 'Reading time',
+    relatedArticles: 'Related articles',
+    gallery: 'Gallery',
+  },
+  week: {
+    babySize: 'Baby size',
+    babyWeight: 'Baby weight',
+    yourBody: 'Your body',
+    babyDevelopment: 'Baby development',
+    advice: 'Tips of the week',
+    medicalCheckup: 'Medical checkup',
+  },
+  vaccine: {
+    title: 'Vaccine schedule',
+    mandatory: 'Mandatory',
+    recommended: 'Recommended',
+    ageMonths: 'At {{age}} months',
+    doses: '{{n}} dose(s)',
+    sideEffects: 'Possible side effects',
+  },
+  milestone: {
+    title: 'Development milestones',
+    motor: 'Motor skills',
+    language: 'Language',
+    social: 'Social',
+    cognitive: 'Cognitive',
+    alert: 'Consult your pediatrician if this milestone is not reached',
+  },
+  recipe: {
+    title: 'Recipe',
+    ingredients: 'Ingredients',
+    steps: 'Instructions',
+    prepTime: 'Preparation time',
+    ageRange: 'For baby {{min}}–{{max}} months',
+    allergens: 'Allergens',
+  },
+  search: {
+    placeholder: 'Search articles, recipes, vaccines...',
+    recentSearches: 'Recent searches',
+    results: '{{count}} result(s)',
+  },
+};

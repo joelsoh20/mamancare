@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Santé Maman & Bébé",
+    "slug": "smi-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "smiapp",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#E8707A"
+    },
+    "ios": { "supportsTablet": false },
+    "android": { "adaptiveIcon": { "backgroundColor": "#E8707A" } },
+    "plugins": ["expo-router"]
+  }
+}

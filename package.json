@@ -1,0 +1,17 @@
+{
+  "name": "smi-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Santé Maternelle et Infantile — Application bilingue FR/EN",
+  "scripts": {
+    "mobile": "pnpm --filter mobile start",
+    "api": "pnpm --filter api dev",
+    "api:seed": "pnpm --filter api seed",
+    "api:migrate": "pnpm --filter api migrate",
+    "build:types": "pnpm --filter @smi/types build",
+    "build:i18n": "pnpm --filter @smi/i18n build"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}
