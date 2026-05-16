@@ -61,8 +61,8 @@ export default function HomeScreen() {
           <Animated.View style={{ opacity: fadeAnim, transform: [{ translateY: slideAnim }] }}>
             <View style={styles.heroHeader}>
               <View>
-                <Text style={styles.heroGreeting}>Bonjour 👋</Text>
-                <Text style={styles.heroTitle}>Santé Maman{'\n'}& Bébé</Text>
+                <Text style={styles.heroGreeting}>Bonjour chère maman 👋</Text>
+                <Text style={styles.heroTitle}>Mamancare</Text>
               </View>
             </View>
             <Text style={styles.heroSub}>Votre guide de la fertilité jusqu'aux 2 ans de bébé</Text>

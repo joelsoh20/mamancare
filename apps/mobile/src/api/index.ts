@@ -4,7 +4,7 @@ import type {
   Category, Module, Article, Vaccine,
   BabyMilestone, NutritionRecipe, SearchResult,
   PaginatedResponse, ApiResponse
-} from '../../types/types';
+} from '@/types';
 
 const client = axios.create({
   baseURL: API_BASE_URL,
